@@ -1,4 +1,4 @@
-## The following is the Context Free Grammar of the Mathy Language
+The following is the Context Free Grammar of the Mathy Language
 
 ```
 program ->   statements;
