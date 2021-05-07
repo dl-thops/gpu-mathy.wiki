@@ -1,4 +1,4 @@
-Welcome to the GPU Mathy wiki!
+# Welcome to the GPU Mathy wiki!
 
 GPU Mathy is our course project for [CS6023](https://www.cse.iitm.ac.in/~rupesh/teaching/gpu/jan21/), under Prof. [Rupesh Nasre](https://www.cse.iitm.ac.in/~rupesh/).
 
