@@ -57,7 +57,7 @@ term    ->   identifier
         |   number;
 
 
-forall_stmt ->   FORALL LEFTPAR IDENTIFIER RIGHTPAR WHERE bound LEFTCURLY NEWLINE;
+forall_stmt ->   FORALL LEFTPAR IDENTIFIER RIGHTPAR WHERE bound LEFTCURLY NEWLINE statements RCURL;
 
 
 prod_sum_stmt  ->   control LEFTPAR expression RIGHTPAR WHERE bound;
